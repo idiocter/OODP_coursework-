@@ -1,0 +1,73 @@
+# Compiled class files
+*.class
+
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+# Avoid ignoring Maven wrapper jar file (.jar files are usually ignored)
+!/.mvn/wrapper/maven-wrapper.jar
+
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+# Eclipse
+.settings/
+.project
+.classpath
+.factorypath
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# VS Code
+.vscode/
+
+# OS Files
+.DS_Store
+Thumbs.db
+*.swp
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+
+# Javadoc files (sometimes generated in root by accident)
+/allclasses-index.html
+/allpackages-index.html
+/element-list
+/help-doc.html
+/index.html
+/overview-summary.html
+/overview-tree.html
+/package-search-index.js
+/type-search-index.js
+/member-search-index.js
+/tag-search-index.js
+/module-search-index.js
+/script-files/
+/resource-files/
+/legal/
+/index-files/
+/com/
+/serialized-form.html
+/search.html
+/package-search-index.js
